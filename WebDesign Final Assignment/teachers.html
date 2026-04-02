@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty | District Funk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body { 
+            margin: 0; 
+            font-family: 'Montserrat', sans-serif; 
+            background: #000; 
+            color: #fff; 
+            line-height: 1.6;
+        }
+
+        header { 
+            background: rgba(0, 0, 0, 0.9); 
+            padding: 10px 40px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            border-bottom: 2px solid #f00; 
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header img { 
+            height: 60px; 
+            width: auto; 
+        }
+
+        nav a { 
+            color: #fff; 
+            margin-left: 30px; 
+            text-decoration: none; 
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover { 
+            color: #f00; 
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .page-title {
+            font-family: 'Oswald';
+            font-size: 52px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #fff;
+            margin-bottom: 60px;
+            letter-spacing: 3px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 50px 30px;
+        }
+
+        .card {
+            text-align: center;
+            transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .img-box {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background: #111;
+            border: 1px solid #222;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            font-family: 'Oswald';
+            font-size: 24px;
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card span {
+            color: #f00;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 2px;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 10px 20px; }
+            nav a { margin-left: 15px; font-size: 12px; }
+            .page-title { font-size: 38px; }
+            .grid { grid-template-columns: repeat(2, 1fr); gap: 30px 15px; }
+        }
+
+        @media (max-width: 480px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="districtfunk.html">
+        <img src="dfredcrown.png" alt="District Funk">
+    </a>
+    <nav>
+    <a href="districtfunk.html">Home</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="signup.html">Sign Up</a>
+    <a href="about us.html">About</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h1 class="page-title">The Faculty</h1>
+    
+    <div class="grid">
+        <div class="card">
+            <div class="img-box">
+                <img src="daniel.jpg" alt="Daniel Proudfoot">
+            </div>
+            <h3>Daniel Proudfoot</h3>
+            <span>Owner / Creative Director</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="jessie.jpg" alt="Jessie Thompson">
+            </div>
+            <h3>Jessie Thompson</h3>
+            <span>Hip Hop</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="sophie.jpg" alt="Sophie Kavanagh">
+            </div>
+            <h3>Sophie Kavanagh</h3>
+            <span>Commercial</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="brody.jpg" alt="Brody McCann">
+            </div>
+            <h3>Brody McCann</h3>
+            <span>Locking</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="chris.png" alt="Chris Crook">
+            </div>
+            <h3>Chris Crook</h3>
+            <span>Breaking</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="darragh.jpg" alt="Darragh Jones">
+            </div>
+            <h3>Darragh Jones</h3>
+            <span>Whacking</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="callum.jpg" alt="Callum Jones">
+            </div>
+            <h3>Callum Jones</h3>
+            <span>Litefeet</span>
+        </div>
+
+        <div class="card">
+            <div class="img-box">
+                <img src="adam.jpg" alt="Adam O'Reilly">
+            </div>
+            <h3>Adam O'Reilly</h3>
+            <span>Hip Hop Choreography</span>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

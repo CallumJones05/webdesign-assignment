@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | District Funk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            margin: 0; 
+            font-family: 'Montserrat', sans-serif; 
+            background: #050505; 
+            color: #fff; 
+            background-image: radial-gradient(circle at top right, #300 0%, transparent 40%);
+            line-height: 1.6;
+        }
+
+        header { 
+            background: rgba(10, 10, 10, 0.9);
+            backdrop-filter: blur(10px); 
+            padding: 10px 40px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            border-bottom: 2px solid #ff0000; 
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-logo { 
+            height: 55px; 
+            width: auto; 
+            transition: 0.3s ease; 
+        }
+
+        .header-logo:hover { 
+            transform: scale(1.05); 
+        }
+
+        nav a { 
+            color: #fff; 
+            margin-left: 25px; 
+            text-decoration: none; 
+            font-size: 14px;
+            text-transform: uppercase;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a.active { 
+            color: #ff0000; 
+        }
+
+        .main-logo {
+            max-width: 450px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 15px rgba(255, 0, 0, 0.3));
+        }
+
+        .container { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            padding: 80px 20px; 
+        }
+
+        .about-header { 
+            text-align: center; 
+            margin-bottom: 60px; 
+        }
+
+        .about-header p { 
+            font-size: 1.2rem; 
+            text-transform: uppercase;
+            color: #ccc; 
+            letter-spacing: 3px; 
+        }
+
+        .bio-content h2 { 
+            font-family: 'Oswald'; 
+            font-size: 2rem; 
+            text-transform: uppercase; 
+            border-left: 5px solid #ff0000; 
+            padding-left: 20px; 
+            margin: 50px 0 20px 0; 
+        }
+
+        .bio-content p { 
+            color: #bbb; 
+            margin-bottom: 20px; 
+        }
+
+        .video-container {
+            margin: 60px 0;
+            background: #0a0a0a;
+            padding: 15px;
+            border: 1px solid #222;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .location-section {
+            margin-top: 100px;
+            text-align: center;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: 450px;
+            background: #111;
+            border: 1px solid #333;
+            margin-top: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            border-top: 1px solid #1a1a1a;
+            color: #666;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 10px 20px; }
+            nav { display: none; }
+            .main-logo { max-width: 80%; }
+            .container { padding: 40px 20px; }
+            .about-header h1 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="districtfunk.html">
+        <img src="dfredcrown.png" alt="District Funk Logo" class="header-logo">
+    </a>
+    <nav>
+        <a href="districtfunk.html">Home</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="about.html" class="active">About</a>
+    </nav>
+</header>
+
+<div class="container">
+    <section class="about-header">
+        <img src="Distrcit Funk  Logo.png" alt="District Funk" class="main-logo">
+        <p>About Us</p>
+    </section>
+
+    <section class="video-section">
+        <h2 style="font-family: 'Oswald'; text-transform: uppercase; color: #ff0000; text-align: center; margin-bottom: 30px;">DF8 - UDO World Champions 2024</h2>
+        <div class="video-container">
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/hH1SS-yN70I" title="DF8 UDO Worlds 2024" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="bio-content">
+        <p>District Funk isn't just a dance school, we are a family that welcomes everybody at all levels of dance. We celebrate Hip Hop culture and are one of the most awarded competitive schools in Irish history. Since the start of District Funk, our school has been a powerhouse in the Irish Hip Hop dance scene, recognized as Dublin’s best school for authentic Hip Hop and street dance culture.</p>
+
+        <h2>Global Dominance</h2>
+        <p>District Funk is a recognized name internationally, consistently proving that Dublin can compete with the very best. Our crews regularly represent Ireland at the <strong>UDO World Hip Hop Championships</strong>. Competing against thousands of dancers from over 30 countries, District Funk has repeatedly climbed the global podium, bringing World Championship gold back to Ireland most recently with our 2024 win by <strong>DF8</strong>.</p>
+
+        <h2>Mainstream Success</h2>
+        <p>Our dancers have earned <strong>"Four Yeses" from the judges on Britain’s Got Talent</strong> and are a frequent feature on shows like <strong>The Late Late Toy Show</strong>, representing the highest standard of youth performance in the country.</p>
+
+        <h2>Street Credibility</h2>
+        <p>We bridge the gap between commercial success and raw street culture. Our faculty and students are prominent figures in the underground scene, featuring in <strong>Red Bull Dance Your Style</strong> and the <strong>Top8 Street Dance Battle</strong>.</p>
+
+        <h2>All-Ireland Champions</h2>
+        <p>Within Ireland, our reputation is undisputed. We are multi-time winners of the <strong>Spectrum All-Ireland Hip Hop Championships</strong>, holding the title as the country’s best dance school.</p>
+    </section>
+
+    <section class="location-section">
+        <h2 style="font-family: 'Oswald'; text-transform: uppercase;">Find Us</h2>
+        <p>Visit our Studio:</p>
+        <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2381.888321017448!2d-6.2603!3d53.3498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTPCsDIwJzU5LjMiTiA2wrAxNSczNy4xIlc!5e0!3m2!1sen!2sie!4v1712000000000" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <p style="margin-top: 20px;"><a href="https://maps.app.goo.gl/FKx59P9nxVSkT9cH6" target="_blank" style="color: #ff0000; text-decoration: none; font-weight: 600; text-transform: uppercase;">View on Google Maps</a></p>
+    </section>
+</div>
+
+<footer>
+    District Funk Dance School | Dublin, Ireland
+</footer>
+
+</body>
+</html>
